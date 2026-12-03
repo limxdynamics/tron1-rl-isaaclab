@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/built%20on-Isaac%20Lab-2f6feb" alt="Built on Isaac Lab">
   <img src="https://img.shields.io/badge/robot-LimX%20TRON1-2f6feb" alt="Robot: LimX TRON1">
   <a href="https://github.com/isaac-sim/IsaacLabExtensionTemplate"><img src="https://img.shields.io/badge/fork%20of-isaac--sim%2FIsaacLabExtensionTemplate-2f6feb" alt="Fork of isaac-sim/IsaacLabExtensionTemplate"></a>
+  <a href="https://huggingface.co/spaces/limxdynamics/tron1-teleop"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-TRON1%20Teleop-FF9D00?logo=huggingface&logoColor=white" alt="在线体验：TRON1 Teleop"></a>
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E5%BC%80%E5%8F%91%E8%80%85%E7%A4%BE%E5%8C%BA-07C160?logo=wechat&logoColor=white" alt="微信开发者社区"></a>
 </p>
 <p align="center"><sub>合作采购请联系 <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
